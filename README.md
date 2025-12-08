@@ -1,0 +1,1 @@
+# nsm-wazuh-yara
